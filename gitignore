@@ -1,0 +1,19 @@
+# Dados e artefatos gerados ao rodar o notebook (download, segmentação, checkpoints)
+Bacteria/
+
+# Checkpoints de modelo, caso fiquem soltos fora da pasta Bacteria/
+*.h5
+*.keras
+
+# Cache e autosave do Jupyter/Colab
+.ipynb_checkpoints/
+__pycache__/
+
+# Ambientes virtuais Python
+venv/
+.venv/
+env/
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
